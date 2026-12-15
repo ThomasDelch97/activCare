@@ -5,11 +5,26 @@
     --light-green: #879B92;
 }
 
+/* ---------- Typography ---------- */
+h1, h2, h3, h4 { line-height: 1.15; color: var(--primary-color); font-weight: 800; letter-spacing: -0.02em; }
+h1 { font-size: clamp(2.1rem, 5.2vw, 3.6rem); }
+h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); }
+h3 { font-size: 1.25rem; }
+
+body {
+    margin: 0;
+}
+
 /*/////// header ///////*/
 
 header {
     border-bottom: 0.1px solid rgb(211, 211, 211, 0.5);
     padding-bottom: 20px;
+    padding-top: 10px;
+    position: fixed;
+    top: 0;
+    background-color: white;
+    width: 100%;
 }
 
 .container {
@@ -35,7 +50,7 @@ a {
 }
 
 .big {
-    height: 300px;
+    height: 420px;
     width: auto;
 }
 
@@ -92,17 +107,47 @@ button {
 }
 
 /*/////// body ///////*/
-
+/* hero */
 /*text*/
-h2 {
-    color: var(--primary-color)
+
+.intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    max-width: 1400px;
+    margin: 160px auto 0;
+    padding: 0 40px;
+}
+
+.eyebrow {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--primary-color);
 }
 
 .intro > div{
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin: 200px; 
+    max-width: 800px;
+}
+
+.intro > div > h1 {
+    text-align: center;
+}
+
+.intro-text {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.intro-action {
+    display: flex;
+    gap: 40px;
 }
 
 /* cards */
@@ -113,16 +158,13 @@ h2 {
     gap: 10px; 
     justify-content: center;
     margin: 48px; 
+    max-width: 1200px
 }
 
 .card {
     background-color: var(--green-gray);
     border-radius: 10px;
     padding: 0 35px 0 35px;
-}
-
-h3 {
-    color: var(--primary-color)
 }
 
 .card > p {
