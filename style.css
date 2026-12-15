@@ -1,20 +1,20 @@
 :root {
     --primary-color: #036D67;
     --secondary-color: #FAAD0F;
+    --green-gray: #E8EFEC;
+    --light-green: #879B92;
 }
+
+/*/////// header ///////*/
 
 header {
-    border-bottom: 0.1px solid lightgray;
-}
-
-img {
-    height: 200px;
-    width: 200px;
+    border-bottom: 0.1px solid rgb(211, 211, 211, 0.5);
+    padding-bottom: 20px;
 }
 
 .container {
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
 
 }
 
@@ -26,13 +26,74 @@ ul {
 
 a {
     text-decoration: none;
+}
+
+/* images */
+.small {
+    height: 80px;
+    width: auto;
+}
+
+.big {
+    height: 300px;
+    width: auto;
+}
+
+/*button*/
+
+button {
+    border-radius: 10px;
+    border: none;
+    padding: 10px 30px 10px 30px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.btn_hdr {
     color: var(--primary-color);
+    background-color: white;
 }
 
-a:hover {
-    color: var(--secondary-color);
+.btn_hdr:active {
+    color: white;
+    background-color: var(--primary-color);
 }
 
+.btn_hdr:hover {
+    color: white;
+    background-color: var(--secondary-color);
+    cursor: pointer;
+}
+
+.btn_hdr:active {
+    color: white;
+    background-color: var(--primary-color);
+}
+
+.rdv {
+    color: white;
+    background-color: var(--primary-color);
+}
+
+.rdv:hover {
+    cursor: pointer;
+    background-color: var(--light-green);
+}
+
+.tel {
+    color: var(--primary-color);
+    background-color: white;
+    border: 1px solid var(--green-gray);
+}
+
+.tel:hover {
+    cursor: pointer;
+    border: 1px solid var(--primary-color); 
+}
+
+/*/////// body ///////*/
+
+/*text*/
 h2 {
     color: var(--primary-color)
 }
@@ -41,9 +102,29 @@ h2 {
     display: flex;
     flex-direction: column;
     align-items: center;
+    margin: 200px; 
 }
 
-button {
-    color: white;
-    background-color: var(--primary-color);
+/* cards */
+
+.intro > div:nth-child(2) {
+    display: flex;
+    flex-direction: row;
+    gap: 10px; 
+    justify-content: center;
+    margin: 48px; 
+}
+
+.card {
+    background-color: var(--green-gray);
+    border-radius: 10px;
+    padding: 0 35px 0 35px;
+}
+
+h3 {
+    color: var(--primary-color)
+}
+
+.card > p {
+    color: gray;
 }
