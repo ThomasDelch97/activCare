@@ -1,3 +1,12 @@
+:root {
+    --primary-color: #036D67;
+    --secondary-color: #FAAD0F;
+}
+
+header {
+    border-bottom: 0.1px solid lightgray;
+}
+
 img {
     height: 200px;
     width: 200px;
@@ -12,5 +21,29 @@ img {
 ul {
     list-style-type: none;
     display: flex;
-    gap: 10px; 
+    gap: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+a:hover {
+    color: var(--secondary-color);
+}
+
+h2 {
+    color: var(--primary-color)
+}
+
+.intro > div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+button {
+    color: white;
+    background-color: var(--primary-color);
 }
