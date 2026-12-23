@@ -67,6 +67,10 @@ button {
 .btn_hdr {
     color: var(--primary-color);
     background-color: white;
+    padding: 10px 30px 10px 30px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
 }
 
 .btn_hdr:active {
@@ -88,6 +92,10 @@ button {
 .rdv {
     color: white;
     background-color: var(--primary-color);
+    padding: 10px 30px 10px 30px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
 }
 
 .rdv:hover {
@@ -169,4 +177,12 @@ button {
 
 .card > p {
     color: gray;
+}
+
+
+/*/////// footer ///////*/
+footer {
+    background-color: var(--primary-color);
+    border-top: 0.1px solid rgb(211, 211, 211, 0.5);
+    padding: 100px;
 }
