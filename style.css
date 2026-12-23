@@ -186,4 +186,54 @@ footer {
     background-color: var(--footer-green);
     border-top: 0.1px solid rgb(211, 211, 211, 0.5);
     padding: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 180px;
 }
+
+.footer-img {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.contact > ul {
+    display: flex;
+    flex-direction: column;
+    color: var(--green-gray);
+}
+
+.surf > ul {
+    display: flex;
+    flex-direction: column;
+}
+
+.btn_footer {
+    color: var(--green-gray);
+}
+
+.btn_footer:hover {
+    color: var(--secondary-color);
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    color: var(--green-gray);
+    transition: transform 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+  }
+
+.social-links a:hover {
+    transform: translateY(-2px);
+    color: var(--secondary-color);
+  }

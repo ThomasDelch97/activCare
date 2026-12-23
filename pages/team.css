@@ -119,16 +119,17 @@ button {
 /*/////// body ///////*/
 
 .hero-intro {
-    margin: 00px auto 160px;
-    padding: 200px 80px 600px 80px;
-    background-color: black;
+    margin: 00px auto 240px;
+    padding: 450px 50px 80px 50px;
+    background-color: var(--primary-color);
     color: var(--green-gray);
-    background-image: url(../images/sport-gym4.avif);
-    background-repeat: no-repeat;
-    background-size: cover;
 }
 
-.hero-intro > p {
+.hero-intro > p:nth-child(1) {
+    font-size: 2.7rem;
+}
+
+.hero-intro > p:nth-child(2) {
     max-width: 50%;
 }
 
@@ -146,8 +147,10 @@ button {
 }
 
 .kine-pics {
-    width: auto;
+    display: block;
     height: 500px;
+    width: auto;
+    margin: 0 auto;
 }
 
 .kine > a {
@@ -165,3 +168,61 @@ footer {
     border-top: 0.1px solid rgb(211, 211, 211, 0.5);
     padding: 80px;
 }
+
+
+/*/////// footer ///////*/
+footer {
+    background-color: var(--footer-green);
+    border-top: 0.1px solid rgb(211, 211, 211, 0.5);
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 180px;
+}
+
+.footer-img {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.contact > ul {
+    display: flex;
+    flex-direction: column;
+    color: var(--green-gray);
+}
+
+.surf > ul {
+    display: flex;
+    flex-direction: column;
+}
+
+.btn_footer {
+    color: var(--green-gray);
+}
+
+.btn_footer:hover {
+    color: var(--secondary-color);
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    color: var(--green-gray);
+    transition: transform 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+  }
+
+.social-links a:hover {
+    transform: translateY(-2px);
+    color: var(--secondary-color);
+  }
