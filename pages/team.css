@@ -1,0 +1,167 @@
+:root {
+    --primary-color: #036D67;
+    --secondary-color: #FAAD0F;
+    --green-gray: #E8EFEC;
+    --light-green: #879B92;
+    --footer-green: #1b8a84;
+}
+
+/* ---------- Typography ---------- */
+h1, h2, h3, h4 { line-height: 1.15; color: var(--primary-color); font-weight: 800; letter-spacing: -0.02em; }
+h1 { font-size: clamp(2.1rem, 5.2vw, 3.6rem); }
+h2 { font-size: clamp(1.7rem, 3.6vw, 2.5rem); }
+h3 { font-size: 1.25rem; }
+
+body {
+    margin: 0;
+}
+
+/*/////// header ///////*/
+
+header {
+    border-bottom: 0.1px solid rgb(211, 211, 211, 0.5);
+    padding-bottom: 20px;
+    padding-top: 10px;
+    position: fixed;
+    top: 0;
+    background-color: white;
+    width: 100%;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 10px;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* images */
+.brand-logo {
+    height: 80px;
+    width: auto;
+}
+
+.big {
+    height: 420px;
+    width: auto;
+}
+
+/*button*/
+
+button {
+    border-radius: 10px;
+    border: none;
+    padding: 10px 30px 10px 30px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.btn_hdr {
+    color: var(--primary-color);
+    background-color: white;
+    padding: 10px 30px 10px 30px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.btn_hdr:active {
+    color: white;
+    background-color: var(--primary-color);
+}
+
+.btn_hdr:hover {
+    color: white;
+    background-color: var(--secondary-color);
+    cursor: pointer;
+}
+
+.btn_hdr:active {
+    color: white;
+    background-color: var(--primary-color);
+}
+
+.rdv {
+    color: white;
+    background-color: var(--primary-color);
+    padding: 10px 30px 10px 30px;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.rdv:hover {
+    cursor: pointer;
+    background-color: var(--light-green);
+}
+
+.tel {
+    color: var(--primary-color);
+    background-color: white;
+    border: 1px solid var(--green-gray);
+}
+
+.tel:hover {
+    cursor: pointer;
+    border: 1px solid var(--primary-color); 
+}
+
+
+/*/////// body ///////*/
+
+.hero-intro {
+    margin: 00px auto 160px;
+    padding: 200px 80px 600px 80px;
+    background-color: black;
+    color: var(--green-gray);
+    background-image: url(../images/sport-gym4.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero-intro > p {
+    max-width: 50%;
+}
+
+.hero-main > h2 {
+    padding: 0 400px 0 400px;
+    text-align: center;
+}
+
+.grid-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin: 80px auto 160px;
+    padding: 0 300px;
+    gap: 120px;
+}
+
+.kine-pics {
+    width: auto;
+    height: 500px;
+}
+
+.kine > a {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.kine > a:hover {
+    color: var(--secondary-color);
+}
+
+/*/////// footer ///////*/
+footer {
+    background-color: var(--footer-green);
+    border-top: 0.1px solid rgb(211, 211, 211, 0.5);
+    padding: 80px;
+}

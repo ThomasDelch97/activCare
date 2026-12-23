@@ -3,6 +3,7 @@
     --secondary-color: #FAAD0F;
     --green-gray: #E8EFEC;
     --light-green: #879B92;
+    --footer-green: #1b8a84;
 }
 
 /* ---------- Typography ---------- */
@@ -182,7 +183,7 @@ button {
 
 /*/////// footer ///////*/
 footer {
-    background-color: var(--primary-color);
+    background-color: var(--footer-green);
     border-top: 0.1px solid rgb(211, 211, 211, 0.5);
     padding: 100px;
 }
