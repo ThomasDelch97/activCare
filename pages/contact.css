@@ -172,7 +172,7 @@ button {
 
 .find-us ul {
     list-style-type: none;
-    background-color: #1b8a84;
+    background-color: var(--footer-green);
     color: var(--green-gray);
     padding: 150px 100px 50px 50px;
 }
@@ -218,6 +218,30 @@ ul p {
 
 .g-maps {
     align-self: center;
+    position: relative;
+    width: 550px;
+    aspect-ratio: 4/3;
+}
+
+.g-maps iframe {
+    display: block;
+    position: relative;
+    z-index:1;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.g-maps::after {
+    content: "";
+    background-color: var(--footer-green);
+    width: 100%; 
+    height: 100%;
+    position: absolute;
+    right: -15px;
+    bottom: -15px;
+    z-index: 0;
+
 }
 
 
