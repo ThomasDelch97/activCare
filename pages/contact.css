@@ -207,6 +207,10 @@ ul p {
     align-self: flex-end;
 }
 
+.g-maps {
+    align-self: center;
+}
+
 
 /*/////// footer ///////*/
 footer {
