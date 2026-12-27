@@ -1,9 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
 :root {
     --primary-color: #036D67;
     --secondary-color: #FAAD0F;
     --green-gray: #E8EFEC;
     --light-green: #879B92;
     --footer-green: #1b8a84;
+    --font-main: 'DM Sans', sans-serif;
 }
 
 /* ---------- Typography ---------- */
@@ -14,6 +17,7 @@ h3 { font-size: 1.25rem; }
 
 body {
     margin: 0;
+    font-family: var(--font-main);
 }
 
 /*/////// header ///////*/
