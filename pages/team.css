@@ -226,3 +226,12 @@ footer {
     transform: translateY(-2px);
     color: var(--secondary-color);
   }
+
+.contact a {
+    color: var(--green-gray);
+}
+
+.contact a:hover {
+    color: var(--secondary-color);
+    cursor: pointer;
+}
