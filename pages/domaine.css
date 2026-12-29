@@ -124,13 +124,22 @@ button {
 /*/////// main ///////*/
 
 .hero {
-    padding: 200px clamp(60px, 16vw, 400px) 0;
+    padding: 0px clamp(60px, 16vw, 400px) 0;
 }
 
 .main-intro {
+    margin: 00px auto 160px;
     padding: 450px 50px 80px 50px;
     background-color: var(--primary-color);
     color: var(--green-gray);
+}
+
+.main-intro > span:nth-child(1) {
+    font-size: 2.7rem;
+}
+
+.main-intro > p:nth-child(2) {
+    max-width: 50%;
 }
 
 .hero-content {
